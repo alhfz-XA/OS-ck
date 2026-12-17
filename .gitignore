@@ -1,0 +1,39 @@
+# Gradle & Build outputs
+.gradle/
+build/
+app/build/
+captures/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Local configuration & IDE
+local.properties
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Android NDK / native temporary files
+.cxx/
+.externalNativeBuild/
+
+# Keystores & signing secrets (jangan upload ke GitHub)
+*.jks
+*.keystore
+keystore.properties
+
+# Logs & temporary files
+*.log
+hs_err_pid*
+
+# Guest OS images & ROM files besar (jangan masuk repo)
+*.img
+*.qcow2
+*.iso
+app/src/main/assets/qemu/qemu-system-aarch64
+app/src/main/assets/qemu/bios.bin
+!app/src/main/assets/qemu/.gitkeep
