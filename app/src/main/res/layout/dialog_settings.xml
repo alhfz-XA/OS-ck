@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/transparent"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:paddingStart="6dp"
+    android:paddingEnd="6dp"
+    android:paddingBottom="6dp">
+
+    <!-- Panel hitam berbingkai garis putih tipis, rata kiri seperti gambar referensi -->
+    <LinearLayout
+        android:layout_width="320dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_settings_panel"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <!-- Settings 1: ROOT (default ON, hijau di atas) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="92dp"
+            android:layout_marginBottom="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_setting_card"
+                android:padding="10dp"
+                android:text="Settings 1"
+                android:textColor="#000000"
+                android:textSize="18sp" />
+
+            <FrameLayout
+                android:id="@+id/toggleRoot"
+                android:layout_width="50dp"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_toggle_track_vertical"
+                android:padding="4dp">
+
+                <View
+                    android:id="@+id/knobRoot"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="top|center_horizontal"
+                    android:background="@drawable/bg_knob_green" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <!-- Settings 2: INTERNET GUEST (default ON, hijau di atas) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="92dp"
+            android:layout_marginBottom="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_setting_card"
+                android:padding="10dp"
+                android:text="Settings 2"
+                android:textColor="#000000"
+                android:textSize="18sp" />
+
+            <FrameLayout
+                android:id="@+id/toggleInternet"
+                android:layout_width="50dp"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_toggle_track_vertical"
+                android:padding="4dp">
+
+                <View
+                    android:id="@+id/knobInternet"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="top|center_horizontal"
+                    android:background="@drawable/bg_knob_green" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <!-- Settings 3: CLIPBOARD & FILE SHARING (default OFF, merah di bawah) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="92dp"
+            android:layout_marginBottom="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_setting_card"
+                android:padding="10dp"
+                android:text="Settings 3"
+                android:textColor="#000000"
+                android:textSize="18sp" />
+
+            <FrameLayout
+                android:id="@+id/toggleClipboard"
+                android:layout_width="50dp"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_toggle_track_vertical"
+                android:padding="4dp">
+
+                <View
+                    android:id="@+id/knobClipboard"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="bottom|center_horizontal"
+                    android:background="@drawable/bg_knob_red" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <!-- Settings 4: SUARA & SENSOR (default OFF, hitam di tengah) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="92dp"
+            android:layout_marginBottom="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_setting_card"
+                android:padding="10dp"
+                android:text="Settings 4"
+                android:textColor="#000000"
+                android:textSize="18sp" />
+
+            <FrameLayout
+                android:id="@+id/toggleAudioSensor"
+                android:layout_width="50dp"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_toggle_track_vertical"
+                android:padding="4dp">
+
+                <View
+                    android:id="@+id/knobAudioSensor"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/bg_knob_black" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <!-- Settings 5: RAM GUEST (kotak putih lingkaran hitam + tumpukan OPTION 1..4) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="96dp"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_setting_card"
+                android:padding="10dp"
+                android:text="Settings 5"
+                android:textColor="#000000"
+                android:textSize="18sp" />
+
+            <FrameLayout
+                android:layout_width="50dp"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_setting_card"
+                android:padding="4dp">
+
+                <View
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/bg_knob_black" />
+            </FrameLayout>
+
+            <!-- Tumpukan vertikal OPTION 1..4 menonjol sedikit keluar tepi kanan panel -->
+            <LinearLayout
+                android:layout_width="86dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="2dp"
+                android:layout_marginEnd="-52dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/btnOption1"
+                    android:layout_width="match_parent"
+                    android:layout_height="22dp"
+                    android:layout_marginBottom="2dp"
+                    android:background="@drawable/bg_option_unselected"
+                    android:gravity="center"
+                    android:text="OPTION 1"
+                    android:textColor="#FFFFFF"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/btnOption2"
+                    android:layout_width="match_parent"
+                    android:layout_height="22dp"
+                    android:layout_marginBottom="2dp"
+                    android:background="@drawable/bg_option_selected"
+                    android:gravity="center"
+                    android:text="OPTION 2"
+                    android:textColor="#000000"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/btnOption3"
+                    android:layout_width="match_parent"
+                    android:layout_height="22dp"
+                    android:layout_marginBottom="2dp"
+                    android:background="@drawable/bg_option_unselected"
+                    android:gravity="center"
+                    android:text="OPTION 3"
+                    android:textColor="#FFFFFF"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/btnOption4"
+                    android:layout_width="match_parent"
+                    android:layout_height="22dp"
+                    android:background="@drawable/bg_option_unselected"
+                    android:gravity="center"
+                    android:text="OPTION 4"
+                    android:textColor="#FFFFFF"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</FrameLayout>
+              <!-- Settings 5: RAM GUEST
+      
