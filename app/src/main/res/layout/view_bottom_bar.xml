@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="64dp"
+    android:background="#000000"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="10dp"
+    android:paddingEnd="10dp">
+
+    <!-- 1. Tombol Folder (kotak membulat putih, ikon folder hitam) -->
+    <ImageButton
+        android:id="@+id/btnFolder"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_bottom_btn_rounded"
+        android:contentDescription="Pilih File OS"
+        android:padding="10dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_folder_black" />
+
+    <!-- 2. Tombol Start (kapsul putih, teks hitam tebal) -->
+    <TextView
+        android:id="@+id/btnStart"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:layout_marginStart="10dp"
+        android:background="@drawable/bg_bottom_btn_pill"
+        android:gravity="center"
+        android:minWidth="92dp"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:text="Start"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <!-- Ruang kosong hitam di tengah -->
+    <View
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_weight="1" />
+
+    <!-- 3. Tombol Gear (lingkaran putih, ikon roda gigi hitam) -->
+    <ImageButton
+        android:id="@+id/btnGear"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_bottom_btn_circle"
+        android:contentDescription="Buka Settings"
+        android:padding="9dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_gear_black" />
+
+    <!-- 4. Tombol X / Fullscreen (lingkaran putih, ikon X panah diagonal hitam) -->
+    <ImageButton
+        android:id="@+id/btnFullscreen"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="8dp"
+        android:background="@drawable/bg_bottom_btn_circle"
+        android:contentDescription="Fullscreen"
+        android:padding="9dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_fullscreen_x_black" />
+
+</LinearLayout>
